@@ -1,13 +1,13 @@
 {
   "username": "exi-0",
-  "generated_at": "2026-11-28T05:11:51Z",
+  "generated_at": "2026-11-29T04:12:19Z",
   "range": {
-    "start": "2025-11-23",
-    "end": "2026-11-28"
+    "start": "2025-11-30",
+    "end": "2026-11-29"
   },
-  "total_contributions": 365,
-  "active_days": 186,
-  "avg_per_active_day": 2.0,
+  "total_contributions": 355,
+  "active_days": 185,
+  "avg_per_active_day": 1.9,
   "current_streak": {
     "length": 0,
     "start": null,
@@ -25,7 +25,7 @@
   "monthly": [
     {
       "month": "2025-11",
-      "total": 10
+      "total": 0
     },
     {
       "month": "2025-12",
@@ -77,34 +77,6 @@
     }
   ],
   "days": [
-    {
-      "date": "2025-11-23",
-      "count": 0
-    },
-    {
-      "date": "2025-11-24",
-      "count": 0
-    },
-    {
-      "date": "2025-11-25",
-      "count": 0
-    },
-    {
-      "date": "2025-11-26",
-      "count": 0
-    },
-    {
-      "date": "2025-11-27",
-      "count": 10
-    },
-    {
-      "date": "2025-11-28",
-      "count": 0
-    },
-    {
-      "date": "2025-11-29",
-      "count": 0
-    },
     {
       "date": "2025-11-30",
       "count": 0
@@ -1559,6 +1531,10 @@
     },
     {
       "date": "2026-11-28",
+      "count": 0
+    },
+    {
+      "date": "2026-11-29",
       "count": 0
     }
   ]
